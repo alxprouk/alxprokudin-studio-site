@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Single Sheet to XLSX — AlxProkudin Studio</title>
+  <meta name="description" content="Free Google Sheets add-on to export one or selected sheets to Excel (.xlsx) with Values-only mode (no #REF!), full formatting and borders, 100% locally in your browser.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../" class="studio-brand">
+        <span class="studio-mark" aria-hidden="true">AP</span>
+        <span>AlxProkudin Studio</span>
+      </a>
+      <nav class="header-nav">
+        <a href="../#products" class="nav-link nav-hide-sm" data-en="All products" data-ru="Все продукты">All products</a>
+        <a href="../privacy-policy.html" class="nav-link nav-hide-sm" data-en="Privacy" data-ru="Конфиденциальность">Privacy</a>
+        <a href="../terms-of-service.html" class="nav-link nav-hide-sm" data-en="Terms" data-ru="Условия">Terms</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="en" onclick="setStudioLang('en')">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" onclick="setStudioLang('ru')">RU</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="product-head" style="margin-bottom:20px;">
+          <img src="../assets/icon.svg" alt="Single Sheet to XLSX" class="product-icon" width="60" height="60" style="width:60px;height:60px;border-radius:16px;">
+          <div>
+            <span class="m3-pill m3-pill-success" data-en="Free Google Sheets™ Add-on" data-ru="Бесплатное дополнение для Google Таблиц">Free Google Sheets™ Add-on</span>
+          </div>
+        </div>
+        <h1 class="hero-title" data-en="Download a single Google Sheets™ tab as a clean .xlsx file." data-ru="Скачайте один лист Google Таблиц как чистый файл .xlsx.">Download a single Google Sheets™ tab as a clean .xlsx file.</h1>
+        <p class="hero-sub" data-en="Google Sheets downloads the entire workbook when you choose Excel (.xlsx). Single Sheet to XLSX lets you pick one or several tabs, strip cross-sheet formulas to avoid #REF! errors, and download right from the sidebar — without sharing your file or granting Google Drive access." data-ru="Штатный экспорт в Excel в Google Таблицах выгружает всю книгу целиком. Single Sheet to XLSX позволяет выбрать один или несколько листов, убрать формулы без ошибок #REF! и скачать .xlsx прямо из боковой панели — без расшаривания и без доступа к Google Диску.">Google Sheets downloads the entire workbook when you choose Excel (.xlsx). Single Sheet to XLSX lets you pick one or several tabs, strip cross-sheet formulas to avoid #REF! errors, and download right from the sidebar — without sharing your file or granting Google Drive access.</p>
+        <div class="hero-actions">
+          <a href="https://workspace.google.com/marketplace" target="_blank" rel="noopener noreferrer" class="m3-btn m3-btn-filled" data-en="Google Workspace Marketplace" data-ru="Google Workspace Marketplace">Google Workspace Marketplace</a>
+          <a href="#how-it-works" class="m3-btn m3-btn-outlined" data-en="How it works" data-ru="Как это работает">How it works</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px;">
+      <div class="container">
+        <div class="showcase-frame">
+          <img src="../assets/sheet-export-preview.png" alt="Single Sheet to XLSX sidebar running inside Google Sheets">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-en="Built for real-world spreadsheets" data-ru="Сделано под реальные рабочие таблицы">Built for real-world spreadsheets</h2>
+        <p class="section-sub" data-en="Everything you need to send one clean tab to a vendor, client, or finance team." data-ru="Всё нужное, чтобы за 2 клика отправить чистый лист поставщику, клиенту или финансистам.">Everything you need to send one clean tab to a vendor, client, or finance team.</p>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3 data-en="Values-only mode (No #REF!)" data-ru="Только значения (без #REF!)">Values-only mode (No #REF!)</h3>
+            <p data-en="Enabled by default. Cross-sheet VLOOKUP, SUM, and IMPORTRANGE cells export as clean calculated values so recipients never see broken #REF! links." data-ru="Включён по умолчанию. Ссылки на другие листы, ВПР и итоги выгружаются чистыми значениями — получатель никогда не увидит #REF!.">Enabled by default. Cross-sheet VLOOKUP, SUM, and IMPORTRANGE cells export as clean calculated values so recipients never see broken #REF! links.</p>
+          </div>
+          <div class="feature-card">
+            <h3 data-en="One or multiple selected tabs" data-ru="Один или несколько листов">One or multiple selected tabs</h3>
+            <p data-en="Export just the active tab or tick several tabs to bundle only what you need into a single .xlsx workbook." data-ru="Скачайте только активную вкладку или отметьте галочками нужные листы, чтобы собрать их в одну аккуратную книгу .xlsx.">Export just the active tab or tick several tabs to bundle only what you need into a single .xlsx workbook.</p>
+          </div>
+          <div class="feature-card">
+            <h3 data-en="Formatting & borders intact" data-ru="Оформление и рамки 1-в-1">Formatting &amp; borders intact</h3>
+            <p data-en="Preserves cell borders, fills, fonts, currency & date number formats, merged cells, frozen rows/columns, column widths, notes, and links." data-ru="Сохраняет границы ячеек, заливки, шрифты, форматы валют и дат, объединённые ячейки, закреплённые шапки, ширины, примечания и ссылки.">Preserves cell borders, fills, fonts, currency &amp; date number formats, merged cells, frozen rows/columns, column widths, notes, and links.</p>
+          </div>
+          <div class="feature-card">
+            <h3 data-en="100% private & local" data-ru="100% приватно и локально">100% private &amp; local</h3>
+            <p data-en="Read-only spreadsheet access, zero Google Drive permissions, zero external servers. Your .xlsx file is assembled directly inside your browser." data-ru="Только чтение таблицы, ноль прав на Google Диск и ноль внешних серверов. Файл .xlsx собирается локально прямо в вашем браузере.">Read-only spreadsheet access, zero Google Drive permissions, zero external servers. Your .xlsx file is assembled directly inside your browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title" data-en="How it works" data-ru="Как пользоваться">How it works</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3 data-en="Open the sidebar" data-ru="Откройте панель">Open the sidebar</h3>
+            <p data-en="In any Google Sheet, go to Extensions → Single Sheet to XLSX → Export to Excel (.xlsx)." data-ru="В любой Google Таблице нажмите Расширения → Single Sheet to XLSX → Export to Excel (.xlsx).">In any Google Sheet, go to Extensions → Single Sheet to XLSX → Export to Excel (.xlsx).</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3 data-en="Choose tabs & mode" data-ru="Выберите листы и режим">Choose tabs &amp; mode</h3>
+            <p data-en="Your active sheet is pre-selected. Pick Values only or Formulas, and adjust the filename if needed." data-ru="Активный лист уже отмечен. Выберите «Только значения» или «С формулами» и при желании поправьте имя файла.">Your active sheet is pre-selected. Pick Values only or Formulas, and adjust the filename if needed.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3 data-en="Download .xlsx" data-ru="Скачайте .xlsx">Download .xlsx</h3>
+            <p data-en="Click Download .xlsx — the file is generated locally in seconds and saved to your Downloads folder." data-ru="Нажмите «Скачать .xlsx» — файл соберётся за пару секунд и сохранится в папку «Загрузки».">Click Download .xlsx — the file is generated locally in seconds and saved to your Downloads folder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-band">
+          <div>
+            <h2 data-en="Need help or found a formatting edge case?" data-ru="Нужна помощь или нашли нюанс с форматированием?">Need help or found a formatting edge case?</h2>
+            <p data-en="Send a quick note to the developer and we will follow up promptly." data-ru="Напишите разработчику — оперативно разберёмся и поправим.">Send a quick note to the developer and we will follow up promptly.</p>
+          </div>
+          <a href="mailto:alxpro.uk@gmail.com?subject=Single%20Sheet%20to%20XLSX%20Support" class="m3-btn m3-btn-filled">alxpro.uk@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 AlxProkudin Studio · Google Sheets™ is a trademark of Google LLC.</span>
+      <div class="footer-links">
+        <a href="../" data-en="Studio home" data-ru="Главная студии">Studio home</a>
+        <a href="../privacy-policy.html" data-en="Privacy Policy" data-ru="Политика конфиденциальности">Privacy Policy</a>
+        <a href="../terms-of-service.html" data-en="Terms of Service" data-ru="Условия использования">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

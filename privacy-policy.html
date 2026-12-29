@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AlxProkudin Studio</title>
+  <meta name="description" content="Privacy Policy for AlxProkudin Studio and Single Sheet to XLSX Google Sheets add-on.">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="studio-brand">
+        <span class="studio-mark" aria-hidden="true">AP</span>
+        <span>AlxProkudin Studio</span>
+      </a>
+      <nav class="header-nav">
+        <a href="sheet-export/" class="nav-link nav-hide-sm">Single Sheet to XLSX</a>
+        <a href="terms-of-service.html" class="nav-link nav-hide-sm" data-en="Terms" data-ru="Условия">Terms</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="en" onclick="setStudioLang('en')">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" onclick="setStudioLang('ru')">RU</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container-narrow">
+    <!-- English (default, always visible without JS for Google review crawlers) -->
+    <article class="legal-card" data-lang-block="en">
+      <h1>Privacy Policy</h1>
+      <p class="legal-meta">Effective date: December 28, 2026 · Applies to AlxProkudin Studio &amp; Single Sheet to XLSX</p>
+
+      <div class="disclosure-box">
+        <strong>Google API Services User Data Policy (Limited Use Disclosure):</strong><br>
+        AlxProkudin Studio's use and transfer of information received from Google APIs to any other app will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p><strong>Single Sheet to XLSX</strong> (developed by <strong>AlxProkudin Studio</strong>) is a Google Sheets™ add-on that lets you export one or more selected tabs from the active spreadsheet into a local Excel (<code>.xlsx</code>) file. We designed the add-on with strict data minimization: your spreadsheet content is processed strictly in memory and inside your browser, and is never transmitted to or stored on any external server operated by us.</p>
+
+      <h2>2. Data We Do NOT Collect</h2>
+      <ul>
+        <li>We do <strong>not</strong> collect, store, log, sell, or transmit your spreadsheet contents, cell values, formulas, file names, or Google account data to any third-party or developer-owned servers.</li>
+        <li>We do <strong>not</strong> access Google Drive™ files, folders, Gmail™, Calendar, or any other Google Workspace service.</li>
+        <li>We do <strong>not</strong> use analytics trackers, advertising SDKs, or user profiling inside the add-on.</li>
+        <li>We do <strong>not</strong> use any Google Workspace user data to train or improve AI/ML models.</li>
+      </ul>
+
+      <h2>3. Google OAuth Permissions (Scopes) and Why They Are Needed</h2>
+      <p>The add-on requests only the minimum scopes required for read-only export inside Google Sheets™:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — used solely to identify the currently open spreadsheet and active tab inside Google Sheets™.</li>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — read-only access used exclusively via Google Sheets API v4 to read cell values, formulas, formatting, cell borders, merges, and column widths of the tabs you explicitly select for export. The add-on cannot modify or delete your spreadsheets.</li>
+        <li><code>https://www.googleapis.com/auth/script.container.ui</code> — used to display the export sidebar inside Google Sheets™ so you can select tabs, choose Values-only or Formulas mode, and trigger your local browser download.</li>
+      </ul>
+
+      <h2>4. How Your Data Is Processed</h2>
+      <p>When you click <strong>Download .xlsx</strong>:</p>
+      <ul>
+        <li>The Google Apps Script backend reads only the tabs you checked in the current spreadsheet via Google Sheets API v4.</li>
+        <li>The structured sheet payload is returned directly to the add-on sidebar running in your browser.</li>
+        <li>The <code>.xlsx</code> workbook is assembled locally in your browser (using the open-source ExcelJS library) and saved directly to your device's Downloads folder.</li>
+        <li>No temporary copies are created in Google Drive, and all in-memory data is discarded immediately after the download finishes or the sidebar closes.</li>
+      </ul>
+
+      <h2>5. Data Storage &amp; Retention</h2>
+      <p>We do not operate a backend database and retain <strong>zero</strong> user data. Because no personal or spreadsheet data is stored by AlxProkudin Studio, there is no server-side copy to retain, share, or delete.</p>
+
+      <h2>6. Revoking Access</h2>
+      <p>You can uninstall the add-on inside Google Sheets™ or revoke its Google account permissions at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-party Connections</a>.</p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>If we update this Privacy Policy, we will post the revised version on this page with an updated effective date.</p>
+
+      <h2>8. Contact</h2>
+      <p>If you have any questions about this Privacy Policy or data handling, contact us at <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
+    </article>
+
+    <!-- Russian -->
+    <article class="legal-card" data-lang-block="ru" style="display:none;">
+      <h1>Политика конфиденциальности</h1>
+      <p class="legal-meta">Дата вступления в силу: 28 декабря 2026 г. · AlxProkudin Studio и дополнение Single Sheet to XLSX</p>
+
+      <div class="disclosure-box">
+        <strong>Соответствие Google API Services User Data Policy (Limited Use):</strong><br>
+        Использование и передача информации, полученной AlxProkudin Studio через Google API, полностью соответствует
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        включая требования Limited Use.
+      </div>
+
+      <h2>1. Общие положения</h2>
+      <p><strong>Single Sheet to XLSX</strong> (разработчик — <strong>AlxProkudin Studio</strong>) — дополнение для Google Таблиц, позволяющее скачать один или несколько выбранных листов открытой таблицы в локальный файл Excel (<code>.xlsx</code>). Обработка данных происходит исключительно в памяти и локально в вашем браузере — мы не передаём и не храним ваши таблицы на каких-либо внешних серверах.</p>
+
+      <h2>2. Какие данные мы НЕ собираем</h2>
+      <ul>
+        <li>Мы <strong>не собираем</strong>, не храним, не логируем, не передаём и не продаём содержимое ваших таблиц, формулы, имена файлов или данные аккаунта Google.</li>
+        <li>Мы <strong>не запрашиваем</strong> доступ к Google Диску, Gmail, Календарю или любым другим сервисам Google Workspace.</li>
+        <li>Внутри дополнения <strong>нет</strong> рекламных SDK, сторонних трекеров аналитики или профилирования.</li>
+        <li>Данные пользователей Google Workspace <strong>никогда не используются</strong> для обучения моделей ИИ/ML.</li>
+      </ul>
+
+      <h2>3. Запрашиваемые разрешения Google (OAuth Scopes)</h2>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — определение открытой таблицы и активной вкладки.</li>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — доступ строго <strong>только на чтение</strong> через Google Sheets API v4 для выгрузки значений, формул, стилей, рамок ячеек, объединений и ширин столбцов выбранных вами листов. Дополнение не может изменять или удалять ваши таблицы.</li>
+        <li><code>https://www.googleapis.com/auth/script.container.ui</code> — отображение боковой панели экспорта внутри Google Таблиц.</li>
+      </ul>
+
+      <h2>4. Как происходит экспорт</h2>
+      <ul>
+        <li>При нажатии <strong>«Скачать .xlsx»</strong> скрипт Google Apps Script читает только отмеченные вами вкладки текущей таблицы через Google Sheets API v4.</li>
+        <li>Данные передаются напрямую в боковую панель в вашем браузере, где библиотека ExcelJS локально собирает файл <code>.xlsx</code> и сохраняет его в папку «Загрузки».</li>
+        <li>Временные копии на Google Диске не создаются; после закрытия панели данные в памяти полностью очищаются.</li>
+      </ul>
+
+      <h2>5. Хранение данных и отзыв доступа</h2>
+      <p>У AlxProkudin Studio нет серверной базы пользовательских данных. Вы можете в любой момент удалить дополнение или отозвать доступ в <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">настройках аккаунта Google</a>.</p>
+
+      <h2>6. Контакты</h2>
+      <p>По любым вопросам конфиденциальности пишите на <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 AlxProkudin Studio</span>
+      <div class="footer-links">
+        <a href="/" data-en="Studio home" data-ru="Главная студии">Studio home</a>
+        <a href="sheet-export/">Single Sheet to XLSX</a>
+        <a href="terms-of-service.html" data-en="Terms of Service" data-ru="Условия использования">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlxProkudin Studio — Focused Software Utilities</title>
+  <meta name="description" content="Independent software studio building clean, privacy-first productivity tools for Google Workspace and the web.">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="studio-brand">
+        <span class="studio-mark" aria-hidden="true">AP</span>
+        <span>AlxProkudin Studio</span>
+      </a>
+      <nav class="header-nav">
+        <a href="#products" class="nav-link nav-hide-sm" data-en="Products" data-ru="Продукты">Products</a>
+        <a href="privacy-policy.html" class="nav-link nav-hide-sm" data-en="Privacy" data-ru="Конфиденциальность">Privacy</a>
+        <a href="terms-of-service.html" class="nav-link nav-hide-sm" data-en="Terms" data-ru="Условия">Terms</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="en" onclick="setStudioLang('en')">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" onclick="setStudioLang('ru')">RU</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="m3-pill m3-pill-primary" data-en="Independent Utility Studio" data-ru="Независимая студия утилит">Independent Utility Studio</span>
+        </div>
+        <h1 class="hero-title" data-en="Small, sharp tools that remove daily workflow friction." data-ru="Небольшие точные инструменты, убирающие лишнюю рутину.">Small, sharp tools that remove daily workflow friction.</h1>
+        <p class="hero-sub" data-en="AlxProkudin Studio designs lightweight, privacy-first software utilities for Google Workspace, browsers, and everyday operations — no bloat, no tracking, no unnecessary permissions." data-ru="AlxProkudin Studio создаёт лёгкие и приватные утилиты для Google Workspace, браузера и ежедневной работы — без перегруза, без трекинга и без лишних разрешений.">AlxProkudin Studio designs lightweight, privacy-first software utilities for Google Workspace, browsers, and everyday operations — no bloat, no tracking, no unnecessary permissions.</p>
+        <div class="hero-actions">
+          <a href="sheet-export/" class="m3-btn m3-btn-filled" data-en="Explore Single Sheet to XLSX" data-ru="Открыть Single Sheet to XLSX">Explore Single Sheet to XLSX</a>
+          <a href="#contact" class="m3-btn m3-btn-outlined" data-en="Contact studio" data-ru="Связаться со студией">Contact studio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <h2 class="section-title" data-en="Products" data-ru="Продукты">Products</h2>
+        <p class="section-sub" data-en="Focused tools built to solve one specific problem properly." data-ru="Узкие инструменты, каждый из которых доведён до ума под одну задачу.">Focused tools built to solve one specific problem properly.</p>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-head">
+              <img src="assets/icon.svg" alt="Single Sheet to XLSX icon" class="product-icon" width="52" height="52">
+              <div>
+                <h3 class="product-name">Single Sheet to XLSX</h3>
+                <span class="m3-pill m3-pill-success" data-en="Free · Google Sheets™ Add-on" data-ru="Бесплатно · Дополнение Google Таблиц">Free · Google Sheets™ Add-on</span>
+              </div>
+            </div>
+            <p class="product-desc" data-en="Export one or selected tabs from Google Sheets™ directly to a clean .xlsx file — with Values-only mode (no broken #REF! links), preserved borders, number formats, and 100% local browser processing." data-ru="Скачивайте один или несколько выбранных листов из Google Таблиц в чистый файл .xlsx — с режимом «Только значения» (без ошибок #REF!), сохранением рамок, форматов и сборкой локально в браузере.">Export one or selected tabs from Google Sheets™ directly to a clean .xlsx file — with Values-only mode (no broken #REF! links), preserved borders, number formats, and 100% local browser processing.</p>
+            <div class="tag-row">
+              <span class="m3-pill m3-pill-neutral" data-en="Values only (No #REF!)" data-ru="Без формул (#REF!)">Values only (No #REF!)</span>
+              <span class="m3-pill m3-pill-neutral" data-en="Multi-tab selection" data-ru="Выбор листов">Multi-tab selection</span>
+              <span class="m3-pill m3-pill-neutral" data-en="Zero Drive access" data-ru="Без доступа к Диску">Zero Drive access</span>
+            </div>
+            <div class="card-actions">
+              <a href="sheet-export/" class="m3-btn m3-btn-filled" data-en="Learn more" data-ru="Подробнее">Learn more</a>
+              <a href="privacy-policy.html" class="m3-btn m3-btn-tonal" data-en="Privacy Policy" data-ru="Конфиденциальность">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="product-card product-card-muted">
+            <div class="product-head">
+              <div class="studio-mark" style="width:52px;height:52px;border-radius:14px;background:var(--md-sys-color-surface-container-high);color:var(--md-sys-color-on-surface-variant);font-size:22px;">+</div>
+              <div>
+                <h3 class="product-name" data-en="Next utilities in progress" data-ru="Следующие утилиты в работе">Next utilities in progress</h3>
+                <span class="m3-pill m3-pill-neutral" data-en="Google Workspace & Web" data-ru="Google Workspace и веб">Google Workspace &amp; Web</span>
+              </div>
+            </div>
+            <p class="product-desc" data-en="More compact tools for spreadsheets, document workflows, and everyday productivity are in development. Have a repetitive annoyance worth solving? Let us know." data-ru="Готовим новые компактные инструменты для таблиц, документов и ежедневных задач. Есть раздражающая рутина, которую стоит решить? Напишите нам.">More compact tools for spreadsheets, document workflows, and everyday productivity are in development. Have a repetitive annoyance worth solving? Let us know.</p>
+            <div class="card-actions">
+              <a href="mailto:alxpro.uk@gmail.com?subject=AlxProkudin%20Studio%20Idea" class="m3-btn m3-btn-outlined" data-en="Suggest a tool" data-ru="Предложить идею">Suggest a tool</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-band">
+          <div>
+            <h2 data-en="Support & feedback" data-ru="Поддержка и обратная связь">Support &amp; feedback</h2>
+            <p data-en="Questions about our add-ons, bug reports, or feature requests — direct reply from the developer." data-ru="Вопросы по дополнениям, баги или пожелания по функциям — прямой ответ от разработчика.">Questions about our add-ons, bug reports, or feature requests — direct reply from the developer.</p>
+          </div>
+          <a href="mailto:alxpro.uk@gmail.com" class="m3-btn m3-btn-filled">alxpro.uk@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 AlxProkudin Studio</span>
+      <div class="footer-links">
+        <a href="sheet-export/" data-en="Single Sheet to XLSX" data-ru="Single Sheet to XLSX">Single Sheet to XLSX</a>
+        <a href="privacy-policy.html" data-en="Privacy Policy" data-ru="Политика конфиденциальности">Privacy Policy</a>
+        <a href="terms-of-service.html" data-en="Terms of Service" data-ru="Условия использования">Terms of Service</a>
+        <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

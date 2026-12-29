@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A56DB"/>
+      <stop offset="100%" stop-color="#0F3DA8"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22A052"/>
+      <stop offset="100%" stop-color="#146C2E"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded M3 squircle base -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <!-- Single sheet card inside -->
+  <rect x="26" y="22" width="62" height="78" rx="10" fill="#FFFFFF"/>
+  <!-- Sheet header bar -->
+  <rect x="34" y="32" width="46" height="10" rx="4" fill="#D3E3FD"/>
+  <!-- Table grid lines (rows) -->
+  <rect x="34" y="49" width="22" height="6" rx="3" fill="#B8C4D9"/>
+  <rect x="60" y="49" width="20" height="6" rx="3" fill="#B8C4D9"/>
+  <rect x="34" y="61" width="22" height="6" rx="3" fill="#D5DCE8"/>
+  <rect x="60" y="61" width="20" height="6" rx="3" fill="#D5DCE8"/>
+  <rect x="34" y="73" width="22" height="6" rx="3" fill="#D5DCE8"/>
+  <rect x="60" y="73" width="20" height="6" rx="3" fill="#D5DCE8"/>
+  <rect x="34" y="85" width="32" height="6" rx="3" fill="#A8C7FA"/>
+  <!-- Export download circular badge (original, no Excel/Sheets logos) -->
+  <circle cx="90" cy="88" r="24" fill="#1A56DB"/>
+  <circle cx="90" cy="88" r="20" fill="url(#badge)"/>
+  <!-- Download arrow -->
+  <path d="M90 77 L90 95 M82 88 L90 96 L98 88 M81 100 L99 100" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
