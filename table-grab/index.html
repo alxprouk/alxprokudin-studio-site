@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TableGrab — Web Table to XLSX &amp; Sheets · AlxProkudin Studio</title>
+  <meta name="description" content="Detect web tables, CSS grids, and paged lists and export clean .xlsx, CSV, or copy to Google Sheets™ 100% locally in Chrome. Free forever for HTML tables, 7-day Pro trial (no card), and $5/month Pro.">
+  <link rel="icon" type="image/svg+xml" href="../assets/table-grab-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../" class="studio-brand">
+        <span class="studio-mark" aria-hidden="true">AP</span>
+        <span>AlxProkudin Studio</span>
+      </a>
+      <nav class="header-nav">
+        <a href="../#products" class="nav-link nav-hide-sm" data-en="All products" data-ru="Все продукты">All products</a>
+        <a href="#pricing" class="nav-link nav-hide-sm" data-en="Pricing" data-ru="Тарифы">Pricing</a>
+        <a href="../privacy-policy.html" class="nav-link nav-hide-sm" data-en="Privacy" data-ru="Конфиденциальность">Privacy</a>
+        <a href="../terms-of-service.html" class="nav-link nav-hide-sm" data-en="Terms" data-ru="Условия">Terms</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="en" onclick="setStudioLang('en')">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" onclick="setStudioLang('ru')">RU</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="product-head" style="margin-bottom:20px;">
+          <img src="../assets/table-grab-icon.svg" alt="TableGrab" class="product-icon" width="60" height="60" style="width:60px;height:60px;border-radius:16px;">
+          <div>
+            <span class="m3-pill m3-pill-primary" data-en="Chrome Extension · Free &amp; Pro" data-ru="Расширение Chrome · Free и Pro">Chrome Extension · Free &amp; Pro</span>
+          </div>
+        </div>
+        <h1 class="hero-title" data-en="Grab any web table into clean .xlsx, CSV, or Google Sheets™." data-ru="Выгружайте любые веб-таблицы в чистый .xlsx, CSV или Google Sheets™.">Grab any web table into clean .xlsx, CSV, or Google Sheets™.</h1>
+        <p class="hero-sub" data-en="Detect HTML tables, React/ARIA grids, and multi-page lists in Chrome Side Panel and export styled .xlsx workbooks with frozen headers, AutoFilter, and live numeric types — 100% locally in your browser." data-ru="Находите HTML-таблицы, React/ARIA-сетки и многостраничные списки в боковой панели Chrome и сохраняйте аккуратный .xlsx с закреплённой шапкой, автофильтром и живыми числами — 100% локально в браузере.">Detect HTML tables, React/ARIA grids, and multi-page lists in Chrome Side Panel and export styled .xlsx workbooks with frozen headers, AutoFilter, and live numeric types — 100% locally in your browser.</p>
+        <div class="hero-actions">
+          <a href="#pricing" class="m3-btn m3-btn-filled" data-en="See Free &amp; Pro plans" data-ru="Тарифы Free и Pro">See Free &amp; Pro plans</a>
+          <a href="#features" class="m3-btn m3-btn-outlined" data-en="Key features" data-ru="Возможности">Key features</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title" data-en="Clean spreadsheets without cloud scrapers" data-ru="Чистые таблицы без облачных парсеров">Clean spreadsheets without cloud scrapers</h2>
+        <p class="section-sub" data-en="Built for analysts, buyers, and researchers who work with private dashboards and web catalogs." data-ru="Для аналитиков, закупщиков и исследователей, которые работают с закрытыми дашбордами и каталогами.">Built for analysts, buyers, and researchers who work with private dashboards and web catalogs.</p>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3 data-en="Styled local .xlsx &amp; UTF-8 CSV" data-ru="Оформленный .xlsx и UTF-8 CSV локально">Styled local .xlsx &amp; UTF-8 CSV</h3>
+            <p data-en="Zero-dependency .xlsx generator produces bold headers, frozen top rows, AutoFilter, smart column widths, zebra striping, and merged cell support (colspan/rowspan). Copy TSV for Google Sheets™ in 1 click." data-ru="Локальный генератор .xlsx создаёт шапку, закреплённую первую строку, автофильтр, автоширину колонок, зебру и поддержку colspan/rowspan. Копирование TSV в Google Sheets™ — в 1 клик.">Zero-dependency .xlsx generator produces bold headers, frozen top rows, AutoFilter, smart column widths, zebra striping, and merged cell support (colspan/rowspan). Copy TSV for Google Sheets™ in 1 click.</p>
+          </div>
+          <div class="feature-card">
+            <h3 data-en="React / ARIA grids &amp; card lists" data-ru="React / ARIA-сетки и списки карточек">React / ARIA grids &amp; card lists</h3>
+            <p data-en="Beyond classic &lt;table&gt; elements, Pro detects modern role=&quot;grid&quot;, role=&quot;table&quot;, admin panels, and repeating product cards, with interactive hover highlight and element picker." data-ru="Помимо обычных &lt;table&gt;, Pro находит современные role=&quot;grid&quot;, админки и повторяющиеся карточки каталогов с подсветкой и выбором кликом прямо на странице.">Beyond classic &lt;table&gt; elements, Pro detects modern role=&quot;grid&quot;, role=&quot;table&quot;, admin panels, and repeating product cards, with interactive hover highlight and element picker.</p>
+          </div>
+          <div class="feature-card">
+            <h3 data-en="Paged &amp; infinite scroll capture" data-ru="Многостраничный захват с дедупликацией">Paged &amp; infinite scroll capture</h3>
+            <p data-en="Turn on Record Mode, click Next page or scroll a virtualized table, and TableGrab automatically appends only unique new rows while skipping repeated headers and duplicates." data-ru="Включите режим записи, листайте страницы или прокручивайте таблицу — TableGrab сам доклеит только уникальные строки и пропустит повторные заголовки.">Turn on Record Mode, click Next page or scroll a virtualized table, and TableGrab automatically appends only unique new rows while skipping repeated headers and duplicates.</p>
+          </div>
+          <div class="feature-card">
+            <h3 data-en="Minimal permissions, 100% private" data-ru="Минимум прав, 100% приватно">Minimal permissions, 100% private</h3>
+            <p data-en="Uses activeTab and on-demand scripting only when you click — no &lt;all_urls&gt;, no background scraping, no analytics. Table data never leaves your browser; only optional Pro license checks touch api.alxprokudin.com." data-ru="Работает только по клику (activeTab + scripting), без &lt;all_urls&gt;, фонового трекинга и аналитики. Данные таблиц не покидают браузер; в сеть уходит только проверка Pro-лицензии на api.alxprokudin.com.">Uses activeTab and on-demand scripting only when you click — no &lt;all_urls&gt;, no background scraping, no analytics. Table data never leaves your browser; only optional Pro license checks touch api.alxprokudin.com.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2 class="section-title" data-en="Simple, honest pricing" data-ru="Простые и честные тарифы">Simple, honest pricing</h2>
+        <p class="section-sub" data-en="Classic HTML table export is free forever without limits. Try Pro free for 7 days (no credit card), then $5/month — cancel anytime." data-ru="Экспорт обычных HTML-таблиц бесплатен навсегда без лимитов. Попробуйте Pro 7 дней бесплатно без карты, затем $5/мес (400 ₽/мес) — отмена в 1 клик.">Classic HTML table export is free forever without limits. Try Pro free for 7 days (no credit card), then $5/month — cancel anytime.</p>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-head">
+              <div>
+                <h3 class="product-name" data-en="Free — Forever" data-ru="Free — Навсегда">Free — Forever</h3>
+                <span class="m3-pill m3-pill-success" data-en="$0 · No credit card" data-ru="$0 · Без карты">$0 · No credit card</span>
+              </div>
+            </div>
+            <ul class="product-desc" style="padding-left:18px;margin:0;display:flex;flex-direction:column;gap:6px;">
+              <li data-en="Unlimited HTML &lt;table&gt; detection &amp; export" data-ru="Безлимитный захват и экспорт HTML-таблиц">Unlimited HTML &lt;table&gt; detection &amp; export</li>
+              <li data-en="Styled .xlsx (frozen header, AutoFilter, colspan/rowspan)" data-ru="Красивый .xlsx (шапка, автофильтр, colspan/rowspan)">Styled .xlsx (frozen header, AutoFilter, colspan/rowspan)</li>
+              <li data-en="UTF-8 BOM .csv &amp; 1-click Copy for Google Sheets™" data-ru="UTF-8 BOM .csv и копирование для Google Sheets™">UTF-8 BOM .csv &amp; 1-click Copy for Google Sheets™</li>
+              <li data-en="Hover highlight &amp; interactive click picker" data-ru="Подсветка на странице и выбор таблицы кликом">Hover highlight &amp; interactive click picker</li>
+              <li data-en="Built-in EN / RU interface, 100% local" data-ru="Встроенный интерфейс EN / RU, 100% локально">Built-in EN / RU interface, 100% local</li>
+            </ul>
+          </article>
+
+          <article class="product-card">
+            <div class="product-head">
+              <div>
+                <h3 class="product-name" data-en="Pro — 7-day Free Trial, then $5/month" data-ru="Pro — 7 дней бесплатно, затем $5/мес">Pro — 7-day Free Trial, then $5/month</h3>
+                <span class="m3-pill m3-pill-primary" data-en="7 days free (no card) · $5 / €5 / 400 ₽" data-ru="7 дней без карты · $5 / €5 / 400 ₽">7 days free (no card) · $5 / €5 / 400 ₽</span>
+              </div>
+            </div>
+            <ul class="product-desc" style="padding-left:18px;margin:0;display:flex;flex-direction:column;gap:6px;">
+              <li data-en="React / ARIA grids, BI dashboards &amp; repeating card lists" data-ru="React / ARIA-сетки, BI-дашборды и списки карточек">React / ARIA grids, BI dashboards &amp; repeating card lists</li>
+              <li data-en="Paged &amp; infinite scroll capture with automatic deduplication" data-ru="Многостраничный захват и infinite scroll с авто-дедупликацией">Paged &amp; infinite scroll capture with automatic deduplication</li>
+              <li data-en="Multi-table export to separate tabs in one .xlsx workbook" data-ru="Мульти-листовой .xlsx (несколько таблиц в одну книгу)">Multi-table export to separate tabs in one .xlsx workbook</li>
+              <li data-en="Drop empty rows/columns, filter &amp; rename columns before export" data-ru="Удаление пустых строк/столбцов, выбор и переименование колонок">Drop empty rows/columns, filter &amp; rename columns before export</li>
+              <li data-en="Live numeric types ($, €, £, ₽, %, dates), cancel anytime" data-ru="Живые числовые типы (₽, $, €, %, даты), отмена в любой момент">Live numeric types ($, €, £, ₽, %, dates), cancel anytime</li>
+            </ul>
+            <div class="card-actions">
+              <a href="https://app.lava.top/products/5fc3e525-a49a-44cc-b494-3d8fc7c31ef6/5e3efd57-efe8-432f-9a48-a7dc2829fbe8" target="_blank" rel="noopener noreferrer" class="m3-btn m3-btn-filled" data-en="Subscribe to Pro — $5/mo" data-ru="Оформить Pro — 400 ₽ / $5">Subscribe to Pro — $5/mo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-band">
+          <div>
+            <h2 data-en="Support &amp; feedback" data-ru="Поддержка и вопросы">Support &amp; feedback</h2>
+            <p data-en="Direct reply from the developer — site compatibility, license questions, or feature requests." data-ru="Прямой ответ от разработчика — совместимость сайтов, вопросы по лицензии или идеи.">Direct reply from the developer — site compatibility, license questions, or feature requests.</p>
+          </div>
+          <a href="mailto:support@alxprokudin.com?subject=TableGrab%20Support" class="m3-btn m3-btn-filled">support@alxprokudin.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 AlxProkudin Studio · Google Sheets™ and Chrome™ are trademarks of Google LLC.</span>
+      <div class="footer-links">
+        <a href="../" data-en="Studio home" data-ru="Главная студии">Studio home</a>
+        <a href="../local-mail-pdf/" data-en="LocalMail PDF" data-ru="LocalMail PDF">LocalMail PDF</a>
+        <a href="../privacy-policy.html" data-en="Privacy Policy" data-ru="Политика конфиденциальности">Privacy Policy</a>
+        <a href="../terms-of-service.html" data-en="Terms of Service" data-ru="Условия использования">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
