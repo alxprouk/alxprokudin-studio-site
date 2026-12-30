@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="i18n.js" defer></script>
+  <script src="carousel.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +22,7 @@
       </a>
       <nav class="header-nav">
         <a href="#products" class="nav-link nav-hide-sm" data-en="Products" data-ru="Продукты">Products</a>
+        <a href="#gallery" class="nav-link nav-hide-sm" data-en="Screenshots" data-ru="Скриншоты">Screenshots</a>
         <a href="privacy-policy.html" class="nav-link nav-hide-sm" data-en="Privacy" data-ru="Конфиденциальность">Privacy</a>
         <a href="terms-of-service.html" class="nav-link nav-hide-sm" data-en="Terms" data-ru="Условия">Terms</a>
         <div class="lang-switch" role="group" aria-label="Language">
@@ -40,7 +42,8 @@
         <h1 class="hero-title" data-en="Small, sharp tools that remove daily workflow friction." data-ru="Небольшие точные инструменты, убирающие лишнюю рутину.">Small, sharp tools that remove daily workflow friction.</h1>
         <p class="hero-sub" data-en="AlxProkudin Studio designs lightweight, privacy-first software utilities for Google Workspace, Chrome, Figma, and Adobe Illustrator — no bloat, no tracking, no unnecessary permissions." data-ru="AlxProkudin Studio создаёт лёгкие и приватные утилиты для Google Workspace, Chrome, Figma и Adobe Illustrator — без перегруза, без трекинга и без лишних разрешений.">AlxProkudin Studio designs lightweight, privacy-first software utilities for Google Workspace, Chrome, Figma, and Adobe Illustrator — no bloat, no tracking, no unnecessary permissions.</p>
         <div class="hero-actions">
-          <a href="sheet-export/" class="m3-btn m3-btn-filled" data-en="Explore Single Sheet to XLSX" data-ru="Открыть Single Sheet to XLSX">Explore Single Sheet to XLSX</a>
+          <a href="#products" class="m3-btn m3-btn-filled" data-en="Explore all 6 products" data-ru="Смотреть все 6 продуктов">Explore all 6 products</a>
+          <a href="#gallery" class="m3-btn m3-btn-tonal" data-en="Screenshots gallery" data-ru="Галерея скриншотов">Screenshots gallery</a>
           <a href="#contact" class="m3-btn m3-btn-outlined" data-en="Contact studio" data-ru="Связаться со студией">Contact studio</a>
         </div>
       </div>
@@ -53,6 +56,10 @@
 
         <div class="products-grid">
           <article class="product-card">
+            <button type="button" class="product-thumb-btn" data-open-gallery="sheet-export" aria-label="View Single Sheet to XLSX screenshots">
+              <img src="assets/screens/sheet-export/01-single-sheet.webp" alt="Single Sheet to XLSX preview" width="1280" height="800" loading="lazy" decoding="async">
+              <span class="product-thumb-pill" data-en="3 screens" data-ru="3 скрина">3 screens</span>
+            </button>
             <div class="product-head">
               <img src="assets/icon.svg" alt="Single Sheet to XLSX icon" class="product-icon" width="52" height="52">
               <div>
@@ -73,6 +80,10 @@
           </article>
 
           <article class="product-card">
+            <button type="button" class="product-thumb-btn" data-open-gallery="auto-email-sheets" aria-label="View Auto Email Sheets screenshots">
+              <img src="assets/screens/auto-email-sheets/01-schedules.webp" alt="Auto Email Sheets preview" width="1280" height="800" loading="lazy" decoding="async">
+              <span class="product-thumb-pill" data-en="3 screens" data-ru="3 скрина">3 screens</span>
+            </button>
             <div class="product-head">
               <img src="assets/auto-email-icon.svg" alt="Auto Email Sheets icon" class="product-icon" width="52" height="52">
               <div>
@@ -93,6 +104,10 @@
           </article>
 
           <article class="product-card">
+            <button type="button" class="product-thumb-btn" data-open-gallery="table-grab" aria-label="View TableGrab screenshots">
+              <img src="assets/screens/table-grab/01-detect-export.webp" alt="TableGrab preview" width="1280" height="800" loading="lazy" decoding="async">
+              <span class="product-thumb-pill" data-en="3 screens" data-ru="3 скрина">3 screens</span>
+            </button>
             <div class="product-head">
               <img src="assets/table-grab-icon.svg" alt="TableGrab icon" class="product-icon" width="52" height="52">
               <div>
@@ -113,6 +128,10 @@
           </article>
 
           <article class="product-card">
+            <button type="button" class="product-thumb-btn" data-open-gallery="local-mail-pdf" aria-label="View LocalMail PDF screenshots">
+              <img src="assets/screens/local-mail-pdf/01-single-export.webp" alt="LocalMail PDF preview" width="1280" height="800" loading="lazy" decoding="async">
+              <span class="product-thumb-pill" data-en="3 screens" data-ru="3 скрина">3 screens</span>
+            </button>
             <div class="product-head">
               <img src="assets/local-mail-pdf-icon.svg" alt="LocalMail PDF icon" class="product-icon" width="52" height="52">
               <div>
@@ -133,6 +152,10 @@
           </article>
 
           <article class="product-card">
+            <button type="button" class="product-thumb-btn" data-open-gallery="prepress-figma" aria-label="View PrepressCheck for Figma screenshots">
+              <img src="assets/screens/prepress-figma/01-preflight.webp" alt="PrepressCheck for Figma preview" width="1600" height="1000" loading="lazy" decoding="async">
+              <span class="product-thumb-pill" data-en="4 screens" data-ru="4 скрина">4 screens</span>
+            </button>
             <div class="product-head">
               <img src="assets/prepresscheck-icon.svg" alt="PrepressCheck for Figma icon" class="product-icon" width="52" height="52">
               <div>
@@ -153,6 +176,10 @@
           </article>
 
           <article class="product-card">
+            <button type="button" class="product-thumb-btn" data-open-gallery="prepress-illustrator" aria-label="View PrepressCheck for Illustrator screenshots">
+              <img src="assets/screens/prepress-illustrator/01-scan-dark.webp" alt="PrepressCheck for Illustrator preview" width="1360" height="800" loading="lazy" decoding="async">
+              <span class="product-thumb-pill" data-en="4 screens" data-ru="4 скрина">4 screens</span>
+            </button>
             <div class="product-head">
               <img src="assets/prepresscheck-icon.svg" alt="PrepressCheck for Illustrator icon" class="product-icon" width="52" height="52">
               <div>
@@ -171,6 +198,147 @@
               <a href="prepress-illustrator/#pricing" class="m3-btn m3-btn-tonal" data-en="Pricing" data-ru="Тарифы">Pricing</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" data-studio-showcase>
+      <div class="container">
+        <div class="m3-showcase-head">
+          <div>
+            <h2 class="section-title" data-en="Products in action" data-ru="Продукты в действии">Products in action</h2>
+            <p class="section-sub" style="margin-bottom:0;" data-en="Real store screenshots from every tool — click any slide to inspect fullscreen." data-ru="Реальные скриншоты из магазинов по каждому инструменту — кликните по кадру для полного экрана.">Real store screenshots from every tool — click any slide to inspect fullscreen.</p>
+          </div>
+          <a href="prepress-figma/" class="m3-btn m3-btn-tonal" data-showcase-link data-en="Open product page" data-ru="Открыть страницу продукта">Open product page</a>
+        </div>
+
+        <div class="m3-chips-row" role="tablist" aria-label="Choose product gallery">
+          <button type="button" class="m3-filter-chip active" role="tab" aria-selected="true" data-showcase-chip="prepress-figma">
+            <img src="assets/prepresscheck-icon.svg" alt="" class="m3-chip-icon" width="18" height="18">
+            <span>PrepressCheck for Figma</span>
+          </button>
+          <button type="button" class="m3-filter-chip" role="tab" aria-selected="false" data-showcase-chip="prepress-illustrator">
+            <img src="assets/prepresscheck-icon.svg" alt="" class="m3-chip-icon" width="18" height="18">
+            <span>PrepressCheck for Illustrator</span>
+          </button>
+          <button type="button" class="m3-filter-chip" role="tab" aria-selected="false" data-showcase-chip="table-grab">
+            <img src="assets/table-grab-icon.svg" alt="" class="m3-chip-icon" width="18" height="18">
+            <span>TableGrab</span>
+          </button>
+          <button type="button" class="m3-filter-chip" role="tab" aria-selected="false" data-showcase-chip="local-mail-pdf">
+            <img src="assets/local-mail-pdf-icon.svg" alt="" class="m3-chip-icon" width="18" height="18">
+            <span>LocalMail PDF</span>
+          </button>
+          <button type="button" class="m3-filter-chip" role="tab" aria-selected="false" data-showcase-chip="auto-email-sheets">
+            <img src="assets/auto-email-icon.svg" alt="" class="m3-chip-icon" width="18" height="18">
+            <span>Auto Email Sheets</span>
+          </button>
+          <button type="button" class="m3-filter-chip" role="tab" aria-selected="false" data-showcase-chip="sheet-export">
+            <img src="assets/icon.svg" alt="" class="m3-chip-icon" width="18" height="18">
+            <span>Single Sheet to XLSX</span>
+          </button>
+        </div>
+
+        <div class="m3-carousel" data-showcase-panel="prepress-figma" data-product-href="prepress-figma/" aria-label="PrepressCheck for Figma gallery">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="PrepressCheck for Figma — Free print preflight, effective DPI, Trim Hazard &amp; bleed guides" data-caption-ru="PrepressCheck for Figma — бесплатный префлайт, эффективный DPI, опасные поля и направляющие вылетов">
+                <img src="assets/screens/prepress-figma/01-preflight.webp" alt="PrepressCheck for Figma preflight" width="1600" height="1000" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Soft-proof RGB → CMYK swatches, Brand Color Map, and shareable JSON profiles" data-caption-ru="Софт-пруф свотчи RGB → CMYK, фирменная карта цветов и JSON-профили">
+                <img src="assets/screens/prepress-figma/02-softproof.webp" alt="PrepressCheck for Figma soft-proof" width="1600" height="1000" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="100% local vector /DeviceCMYK &amp; Grayscale PDF/X-1a export with K100 text &amp; Separate PDFs ZIP" data-caption-ru="100% локальный векторный CMYK и Ч/Б PDF/X-1a с K100-текстом и выгрузкой в ZIP">
+                <img src="assets/screens/prepress-figma/03-cmyk-pdf.webp" alt="PrepressCheck for Figma CMYK PDF" width="1600" height="1000" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Free unlimited Print Frame Builder (mm | in): ISO, Business Cards, US Letter, 1–20 pages" data-caption-ru="Бесплатный генератор печатных фреймов (mm | in): ISO, визитки, Letter, 1–20 страниц">
+                <img src="assets/screens/prepress-figma/04-create.webp" alt="PrepressCheck for Figma create frames" width="1600" height="1000" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m3-carousel" data-ratio="17-10" data-showcase-panel="prepress-illustrator" data-product-href="prepress-illustrator/" hidden aria-label="PrepressCheck for Illustrator gallery">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="PrepressCheck for Illustrator — InDesign-style live preflight panel across 5 print blocks" data-caption-ru="PrepressCheck for Illustrator — живой префлайт в стиле InDesign по 5 блокам печати">
+                <img src="assets/screens/prepress-illustrator/01-scan-dark.webp" alt="PrepressCheck for Illustrator scan" width="1360" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Detect unoutlined live text, missing fonts &amp; knockouts — fix in 1 click" data-caption-ru="Находит незакривлённый текст, пропавшие шрифты и выворотки — фикс в 1 клик">
+                <img src="assets/screens/prepress-illustrator/02-live-text-fix.webp" alt="PrepressCheck for Illustrator live text" width="1360" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Custom print-shop .json profiles with automatic Illustrator Light/Dark theme sync" data-caption-ru="Кастомные .json-профили типографии и автоматическая светлая/тёмная тема Illustrator">
+                <img src="assets/screens/prepress-illustrator/03-profiles-light.webp" alt="PrepressCheck for Illustrator profiles" width="1360" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Free forever core, 7-day Pro trial ($5/mo), and printable HTML/PDF reports" data-caption-ru="Бесплатное ядро навсегда, 7 дней триал ($5/мес) и печатные HTML/PDF-отчёты">
+                <img src="assets/screens/prepress-illustrator/04-plan-report.webp" alt="PrepressCheck for Illustrator report" width="1360" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m3-carousel" data-showcase-panel="table-grab" data-product-href="table-grab/" hidden aria-label="TableGrab gallery">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="TableGrab — detect HTML tables, React/ARIA grids, and card lists instantly in Chrome" data-caption-ru="TableGrab — мгновенный поиск HTML-таблиц, React/ARIA-сеток и карточек в Chrome">
+                <img src="assets/screens/table-grab/01-detect-export.webp" alt="TableGrab detection" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Clean preview, filter/rename columns, and export styled .xlsx with live numeric types" data-caption-ru="Предпросмотр, фильтрация/переименование колонок и экспорт .xlsx с живыми числами">
+                <img src="assets/screens/table-grab/02-clean-preview.webp" alt="TableGrab preview" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Paged &amp; infinite-scroll Record Mode with automatic deduplication" data-caption-ru="Многостраничный захват и infinite scroll с автоматической дедупликацией">
+                <img src="assets/screens/table-grab/03-paged-capture.webp" alt="TableGrab paged capture" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m3-carousel" data-showcase-panel="local-mail-pdf" data-product-href="local-mail-pdf/" hidden aria-label="LocalMail PDF gallery">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="LocalMail PDF — save Gmail™ emails &amp; receipts as vector PDFs locally with zero OAuth" data-caption-ru="LocalMail PDF — сохраняйте письма и чеки из Gmail™ в векторный PDF локально без OAuth">
+                <img src="assets/screens/local-mail-pdf/01-single-export.webp" alt="LocalMail PDF single export" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Batch-export selected receipts into a merged PDF with Table of Contents or ZIP" data-caption-ru="Пакетный экспорт чеков в склеенный PDF с оглавлением или ZIP с вложениями">
+                <img src="assets/screens/local-mail-pdf/02-batch-receipts.webp" alt="LocalMail PDF batch receipts" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Searchable vector PDF with Cyrillic, clickable links, tables &amp; SHA-256 stamp" data-caption-ru="Векторный PDF с поиском, кириллицей, таблицами и архивным штампом SHA-256">
+                <img src="assets/screens/local-mail-pdf/03-vector-pdf.webp" alt="LocalMail PDF vector output" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m3-carousel" data-showcase-panel="auto-email-sheets" data-product-href="auto-email-sheets/" hidden aria-label="Auto Email Sheets gallery">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="Auto Email Sheets — schedule tabs, run manual tests &amp; pause triggers instantly" data-caption-ru="Auto Email Sheets — расписания, ручные тесты и мгновенная пауза триггеров">
+                <img src="assets/screens/auto-email-sheets/01-schedules.webp" alt="Auto Email Sheets schedules" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Choose XLSX / PDF / CSV / inline HTML tables, Smart Formulas &amp; {{A1}} tags" data-caption-ru="Выбор XLSX / PDF / CSV / HTML-таблицы, Smart Formulas и тегов {{A1}}">
+                <img src="assets/screens/auto-email-sheets/02-editor.webp" alt="Auto Email Sheets editor" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Full Run History log (Sent / Skipped / Error) and daily quota indicator" data-caption-ru="Полная история запусков (Sent / Skipped / Error) и индикатор квоты">
+                <img src="assets/screens/auto-email-sheets/03-history.webp" alt="Auto Email Sheets history" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m3-carousel" data-showcase-panel="sheet-export" data-product-href="sheet-export/" hidden aria-label="Single Sheet to XLSX gallery">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="Single Sheet to XLSX — export one active tab with Values-only mode (no #REF!)" data-caption-ru="Single Sheet to XLSX — экспорт одного листа в режиме «Только значения» (без #REF!)">
+                <img src="assets/screens/sheet-export/01-single-sheet.webp" alt="Single Sheet to XLSX single tab" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Select multiple tabs to bundle into one clean .xlsx workbook locally" data-caption-ru="Выбор нескольких листов для сборки одной чистой книги .xlsx локально">
+                <img src="assets/screens/sheet-export/02-multi-sheet.webp" alt="Single Sheet to XLSX multi tab" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Built-in EN / RU sidebar switcher and instant download" data-caption-ru="Встроенный переключатель EN / RU и мгновенная загрузка">
+                <img src="assets/screens/sheet-export/03-ru-export.webp" alt="Single Sheet to XLSX RU mode" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

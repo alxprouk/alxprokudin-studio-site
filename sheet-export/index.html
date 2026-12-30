@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <script src="../i18n.js" defer></script>
+  <script src="../carousel.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -50,10 +51,22 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top:8px;">
+    <section class="section" id="screenshots" style="padding-top:8px;">
       <div class="container">
-        <div class="showcase-frame">
-          <img src="../assets/sheet-export-preview.png" alt="Single Sheet to XLSX sidebar running inside Google Sheets">
+        <div class="m3-carousel" aria-label="Single Sheet to XLSX screenshots">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="Export the active tab in 1 click with Values-only mode (zero #REF! errors)" data-caption-ru="Экспорт активного листа в 1 клик в режиме «Только значения» (без ошибок #REF!)">
+                <img src="../assets/screens/sheet-export/01-single-sheet.webp" alt="Single Sheet to XLSX — single active sheet export" width="1280" height="800" fetchpriority="high" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Select multiple tabs to bundle into one clean .xlsx workbook with borders &amp; formats intact" data-caption-ru="Выбирайте несколько листов для сборки одной чистой книги .xlsx с сохранением рамок и форматов">
+                <img src="../assets/screens/sheet-export/02-multi-sheet.webp" alt="Single Sheet to XLSX — multi-tab selection" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Built-in EN / RU sidebar switcher and instant local browser download" data-caption-ru="Встроенный переключатель EN / RU и мгновенное локальное скачивание в браузере">
+                <img src="../assets/screens/sheet-export/03-ru-export.webp" alt="Single Sheet to XLSX — RU interface and export confirmation" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

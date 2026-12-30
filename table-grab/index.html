@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <script src="../i18n.js" defer></script>
+  <script src="../carousel.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -47,6 +48,26 @@
         <div class="hero-actions">
           <a href="#pricing" class="m3-btn m3-btn-filled" data-en="See Free &amp; Pro plans" data-ru="Тарифы Free и Pro">See Free &amp; Pro plans</a>
           <a href="#features" class="m3-btn m3-btn-outlined" data-en="Key features" data-ru="Возможности">Key features</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" style="padding-top:8px;">
+      <div class="container">
+        <div class="m3-carousel" aria-label="TableGrab screenshots">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="Instantly detect HTML tables, React/ARIA grids, and card lists with live page highlight" data-caption-ru="Мгновенный поиск HTML-таблиц, React/ARIA-сеток и карточек с живой подсветкой на странице">
+                <img src="../assets/screens/table-grab/01-detect-export.webp" alt="TableGrab — table detection and instant export" width="1280" height="800" fetchpriority="high" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Preview, drop empty rows/columns, rename headers, and export styled .xlsx with live numeric types" data-caption-ru="Предпросмотр, удаление пустых строк, переименование колонок и экспорт .xlsx с живыми числами">
+                <img src="../assets/screens/table-grab/02-clean-preview.webp" alt="TableGrab — clean preview and column filtering" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Paged &amp; infinite-scroll Record Mode with automatic row deduplication — 100% locally" data-caption-ru="Многостраничный сбор и infinite scroll с автоматической дедупликацией строк — 100% локально">
+                <img src="../assets/screens/table-grab/03-paged-capture.webp" alt="TableGrab — paged capture and deduplication" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

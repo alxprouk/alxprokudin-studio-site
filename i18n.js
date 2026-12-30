@@ -3,12 +3,12 @@
   var STORAGE_KEY = 'alx_studio_lang';
 
   function detectInitialLang() {
+    var qp = new URLSearchParams(window.location.search).get('lang');
+    if (qp === 'en' || qp === 'ru') return qp;
     try {
       var saved = localStorage.getItem(STORAGE_KEY);
       if (saved === 'en' || saved === 'ru') return saved;
     } catch (e) {}
-    var qp = new URLSearchParams(window.location.search).get('lang');
-    if (qp === 'en' || qp === 'ru') return qp;
     var nav = (navigator.language || 'en').toLowerCase();
     return nav.indexOf('ru') === 0 ? 'ru' : 'en';
   }
@@ -34,6 +34,10 @@
     for (var k = 0; k < btns.length; k++) {
       btns[k].classList.toggle('active', btns[k].getAttribute('data-set-lang') === l);
     }
+
+    try {
+      window.dispatchEvent(new CustomEvent('studio-lang-change', { detail: l }));
+    } catch (e) {}
   }
 
   window.setStudioLang = applyLang;

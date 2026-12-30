@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <script src="../i18n.js" defer></script>
+  <script src="../carousel.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -47,6 +48,26 @@
         <div class="hero-actions">
           <a href="#pricing" class="m3-btn m3-btn-filled" data-en="See Free &amp; Pro plans" data-ru="Тарифы Free и Pro">See Free &amp; Pro plans</a>
           <a href="#features" class="m3-btn m3-btn-outlined" data-en="Key features" data-ru="Возможности">Key features</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" style="padding-top:8px;">
+      <div class="container">
+        <div class="m3-carousel" aria-label="LocalMail PDF screenshots">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="Save any Gmail™ email or receipt as a clean searchable vector PDF directly from Chrome Side Panel" data-caption-ru="Сохраняйте любое письмо или чек из Gmail™ в векторный PDF прямо из боковой панели Chrome">
+                <img src="../assets/screens/local-mail-pdf/01-single-export.webp" alt="LocalMail PDF — single email export" width="1280" height="800" fetchpriority="high" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Batch-export selected receipts from Gmail™ Inbox into one merged PDF with Table of Contents or ZIP" data-caption-ru="Пакетный экспорт выбранных чеков из Gmail™ в один PDF с оглавлением или ZIP с вложениями">
+                <img src="../assets/screens/local-mail-pdf/02-batch-receipts.webp" alt="LocalMail PDF — batch receipts export" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Crisp searchable vector PDF with Cyrillic, tables, links, and optional SHA-256 verification stamp" data-caption-ru="Чёткий векторный PDF с кириллицей, таблицами, ссылками и опциональным штампом SHA-256">
+                <img src="../assets/screens/local-mail-pdf/03-vector-pdf.webp" alt="LocalMail PDF — vector PDF output preview" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

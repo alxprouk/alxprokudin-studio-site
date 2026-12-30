@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <script src="../i18n.js" defer></script>
+  <script src="../carousel.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -47,6 +48,26 @@
         <div class="hero-actions">
           <a href="#pricing" class="m3-btn m3-btn-filled" data-en="See Free &amp; Pro plans" data-ru="Тарифы Free и Pro">See Free &amp; Pro plans</a>
           <a href="#features" class="m3-btn m3-btn-outlined" data-en="Key features" data-ru="Возможности">Key features</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" style="padding-top:8px;">
+      <div class="container">
+        <div class="m3-carousel" aria-label="Auto Email Sheets screenshots">
+          <div class="m3-carousel-shell">
+            <div class="m3-carousel-track">
+              <div class="m3-carousel-slide" data-caption-en="Manage active schedules, run manual tests, and toggle instant Pause directly from the sidebar" data-caption-ru="Управляйте расписаниями, запускайте тест и ставьте на мгновенную паузу прямо из боковой панели">
+                <img src="../assets/screens/auto-email-sheets/01-schedules.webp" alt="Auto Email Sheets — schedules list inside Google Sheets" width="1280" height="800" fetchpriority="high" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Pick tabs, XLSX / PDF / CSV / inline HTML formats, Smart Formulas, and {{A1}} subject tags" data-caption-ru="Выбор листов, форматов XLSX / PDF / CSV / HTML-таблицы, Smart Formulas и динамических тегов {{A1}}">
+                <img src="../assets/screens/auto-email-sheets/02-editor.webp" alt="Auto Email Sheets — schedule editor" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+              <div class="m3-carousel-slide" data-caption-en="Transparent delivery Run History with Sent / Skipped / Error statuses and daily quota indicator" data-caption-ru="Прозрачная история отправок со статусами Sent / Skipped / Error и индикатором дневной квоты">
+                <img src="../assets/screens/auto-email-sheets/03-history.webp" alt="Auto Email Sheets — delivery run history" width="1280" height="800" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
