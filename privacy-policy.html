@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — AlxProkudin Studio</title>
-  <meta name="description" content="Privacy Policy for AlxProkudin Studio Google Sheets add-ons and Chrome extensions (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF).">
+  <meta name="description" content="Privacy Policy for AlxProkudin Studio productivity tools (Google Sheets add-ons, Chrome extensions, Figma & Adobe Illustrator plugins).">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
     <!-- English (default, always visible without JS for Google review crawlers) -->
     <article class="legal-card" data-lang-block="en">
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Effective date: December 30, 2026 · Applies to all AlxProkudin Studio Google Sheets™ add-ons &amp; Chrome™ extensions (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF)</p>
+      <p class="legal-meta">Effective date: December 30, 2026 · Applies to all AlxProkudin Studio products (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF, PrepressCheck for Figma, PrepressCheck for Illustrator)</p>
 
       <div class="disclosure-box">
         <strong>Google API Services User Data Policy (Limited Use Disclosure):</strong><br>
@@ -118,17 +118,24 @@
         <li><strong>Local Preferences:</strong> UI language, formatting presets, and cached license status are stored locally in <code>chrome.storage.local</code>.</li>
       </ul>
 
-      <h2>7. Changes to This Policy</h2>
+      <h2>7. Design &amp; Print Plugins (PrepressCheck for Figma &amp; PrepressCheck for Illustrator)</h2>
+      <ul>
+        <li><strong>PrepressCheck for Figma:</strong> All print preflight checks, soft-proof CMYK calculations, frame generation, bleed guides, and vector <code>/DeviceCMYK</code> / Grayscale <code>PDF/X-1a</code> &amp; <code>.zip</code> exports run <strong>100% locally</strong> inside the Figma plugin sandbox. Zero design frames, layers, images, fonts, or exported PDFs are ever transmitted to any server. UI preferences, custom profiles, and cached license status are stored locally in <code>figma.clientStorage</code>.</li>
+        <li><strong>PrepressCheck for Illustrator:</strong> All document inspection (<code>host.jsx</code>), XMP/link resolution, 1-click Auto-Fix operations, custom JSON profile import/export, and HTML/PDF preflight reports run <strong>100% locally</strong> inside Adobe Illustrator. No <code>.ai</code> artwork, file paths, links, fonts, or images ever leave your computer.</li>
+        <li><strong>Optional License API:</strong> Only when you explicitly start a 7-day Pro Trial, activate/refresh/deactivate a Pro key, or request key recovery by email does the plugin contact <code>https://api.alxprokudin.com</code> with your product ID, email/key, and a random local device ID (for enforcing the 3-device seat limit).</li>
+      </ul>
+
+      <h2>8. Changes to This Policy</h2>
       <p>If we update this Privacy Policy, we will post the revised version on this page with an updated effective date.</p>
 
-      <h2>8. Contact</h2>
+      <h2>9. Contact</h2>
       <p>If you have any questions about this Privacy Policy, security practices, or data deletion requests, contact us at <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> or <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
     </article>
 
     <!-- Russian -->
     <article class="legal-card" data-lang-block="ru" style="display:none;">
       <h1>Политика конфиденциальности</h1>
-      <p class="legal-meta">Дата вступления в силу: 30 декабря 2026 г. · Все дополнения Google Таблиц и расширения Chrome от AlxProkudin Studio (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF)</p>
+      <p class="legal-meta">Дата вступления в силу: 30 декабря 2026 г. · Все продукты AlxProkudin Studio (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF, PrepressCheck for Figma, PrepressCheck for Illustrator)</p>
 
       <div class="disclosure-box">
         <strong>Соответствие Google API Services User Data Policy (Limited Use):</strong><br>
@@ -177,7 +184,14 @@
         <li><strong>LocalMail PDF:</strong> работает локально в открытой вкладке <code>https://mail.google.com/*</code> без запроса Gmail OAuth. Письма, чеки и вложения конвертируются в <code>.pdf</code> и <code>.zip</code> строго на вашем устройстве.</li>
       </ul>
 
-      <h2>6. Контакты</h2>
+      <h2>6. Плагины дизайна и печати (PrepressCheck для Figma и Illustrator)</h2>
+      <ul>
+        <li><strong>PrepressCheck for Figma:</strong> вся предпечатная проверка, расчёты софт-пруфа CMYK, создание фреймов и экспорт векторных <code>CMYK</code> / <code>Grayscale</code> <code>PDF/X-1a</code> и <code>.zip</code> выполняются <strong>100% локально</strong> внутри плагина. Макеты, слои, изображения, шрифты и PDF никогда не отправляются на сервер.</li>
+        <li><strong>PrepressCheck for Illustrator:</strong> вся проверка макетов, автофиксы, профили <code>.json</code> и отчёты выполняются <strong>100% локально</strong> внутри Adobe Illustrator. Ваши файлы <code>.ai</code>, связи, шрифты и картинки не покидают компьютер.</li>
+        <li><strong>Опциональная проверка лицензии:</strong> к <code>https://api.alxprokudin.com</code> уходят только явные запросы активации 7-дневного триала или Pro-ключа (код продукта, email/ключ и случайный локальный идентификатор устройства для лимита 3 устройств).</li>
+      </ul>
+
+      <h2>7. Контакты</h2>
       <p>По вопросам конфиденциальности и удаления данных: <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> или <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
     </article>
   </main>
@@ -191,6 +205,8 @@
         <a href="auto-email-sheets/">Auto Email Sheets</a>
         <a href="table-grab/">TableGrab</a>
         <a href="local-mail-pdf/">LocalMail PDF</a>
+        <a href="prepress-figma/">PrepressCheck for Figma</a>
+        <a href="prepress-illustrator/">PrepressCheck for Illustrator</a>
         <a href="terms-of-service.html" data-en="Terms of Service" data-ru="Условия использования">Terms of Service</a>
       </div>
     </div>
