@@ -20,7 +20,7 @@
         <span>AlxProkudin Studio</span>
       </a>
       <nav class="header-nav">
-        <a href="sheet-export/" class="nav-link nav-hide-sm">Single Sheet to XLSX</a>
+        <a href="/#products" class="nav-link nav-hide-sm" data-en="Products" data-ru="Продукты">Products</a>
         <a href="terms-of-service.html" class="nav-link nav-hide-sm" data-en="Terms" data-ru="Условия">Terms</a>
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn active" data-set-lang="en" onclick="setStudioLang('en')">EN</button>
@@ -34,114 +34,151 @@
     <!-- English (default, always visible without JS for Google review crawlers) -->
     <article class="legal-card" data-lang-block="en">
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Effective date: December 29, 2026 · Applies to all AlxProkudin Studio Google Sheets™ add-ons &amp; Chrome™ extensions (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF)</p>
+      <p class="legal-meta">Effective date: December 30, 2026 · Applies to all AlxProkudin Studio Google Sheets™ add-ons &amp; Chrome™ extensions (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF)</p>
 
       <div class="disclosure-box">
         <strong>Google API Services User Data Policy (Limited Use Disclosure):</strong><br>
-        AlxProkudin Studio's use and transfer of information received from Google APIs to any other app will adhere to the
+        AlxProkudin Studio's use and transfer of raw or derived user data received from Google Workspace APIs to any other app will adhere to the
         <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
-        including the Limited Use requirements.
+        including the Limited Use requirements. We do <strong>not</strong> use any Google Workspace user data (raw, aggregated/anonymized, or derived) to develop, improve, or train generalized AI/ML models, and we do <strong>not</strong> integrate with any third-party AI/ML providers.
       </div>
 
       <h2>1. Overview</h2>
-      <p><strong>AlxProkudin Studio</strong> builds privacy-first productivity utilities for Google Workspace™ (<strong>Single Sheet to XLSX</strong>, <strong>Auto Email Sheets</strong>) and Google Chrome™ (<strong>TableGrab</strong>, <strong>LocalMail PDF</strong>). Every product is engineered around strict data minimization and local-first processing: your spreadsheet contents, webpage tables, and Gmail™ emails are processed directly inside your browser or Google Apps Script runtime and are <strong>never</strong> uploaded to, inspected by, or stored on developer servers.</p>
+      <p><strong>AlxProkudin Studio</strong> develops privacy-first productivity tools for Google Workspace™ (<strong>Single Sheet to XLSX</strong>, <strong>Auto Email Sheets</strong>) and Google Chrome™ (<strong>TableGrab</strong>, <strong>LocalMail PDF</strong>). Every product follows strict data minimization: your spreadsheet contents, webpage tables, and Gmail™ emails are processed directly inside your browser or inside Google's Apps Script runtime and are <strong>never</strong> uploaded to, inspected by, or stored on developer-operated servers.</p>
 
-      <h2>2. Data We Do NOT Collect</h2>
+      <h2>2. Data We Access &amp; Data We Do NOT Collect</h2>
       <ul>
-        <li>We do <strong>not</strong> collect, store, log, sell, or transmit your spreadsheet contents, cell values, formulas, file names, or Google account data to any third-party or developer-owned servers.</li>
-        <li>We do <strong>not</strong> access Google Drive™ files, folders, Gmail™, Calendar, or any other Google Workspace service.</li>
-        <li>We do <strong>not</strong> use analytics trackers, advertising SDKs, or user profiling inside the add-on.</li>
-        <li>We do <strong>not</strong> use any Google Workspace user data to train or improve AI/ML models.</li>
+        <li><strong>Google Sheets™ data accessed (transiently, on user action or user-configured schedule):</strong> Only the cell values, formulas, formatting, borders, merged regions, column widths, and tab names of the specific tabs you explicitly select for export or scheduled email delivery.</li>
+        <li><strong>User email address (Auto Email Sheets only):</strong> Read via Google Apps Script to pre-fill test emails and identify optional Pro trial/license status.</li>
+        <li>We do <strong>not</strong> collect, log, store, sell, or transfer your spreadsheet contents, cell values, formulas, exported files, or email recipients to developer-owned or third-party servers.</li>
+        <li>We do <strong>not</strong> access Google Drive™ files/folders, Gmail™ inbox messages (via API), Google Calendar, or any other Google Workspace service.</li>
+        <li>We do <strong>not</strong> use advertising SDKs, third-party analytics trackers, user profiling, or external AI/ML models.</li>
       </ul>
 
-      <h2>3. Google OAuth Permissions (Scopes) and Why They Are Needed</h2>
-      <p>The add-on requests only the minimum scopes required for read-only export inside Google Sheets™:</p>
+      <h2>3. Google OAuth Permissions (Scopes) &amp; Data Usage</h2>
+
+      <h3>3.1 Single Sheet to XLSX (Google Sheets™ Add-on)</h3>
+      <p>Requests only the minimum read-only scopes needed to export selected tabs to a local <code>.xlsx</code> file:</p>
       <ul>
-        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — used solely to identify the currently open spreadsheet and active tab inside Google Sheets™.</li>
-        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — read-only access used exclusively via Google Sheets API v4 to read cell values, formulas, formatting, cell borders, merges, and column widths of the tabs you explicitly select for export. The add-on cannot modify or delete your spreadsheets.</li>
-        <li><code>https://www.googleapis.com/auth/script.container.ui</code> — used to display the export sidebar inside Google Sheets™ so you can select tabs, choose Values-only or Formulas mode, and trigger your local browser download.</li>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — identifies the currently open spreadsheet and active tab inside Google Sheets™.</li>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — read-only access via Google Sheets API v4 solely to read cell values, formulas, styles, borders, merges, and column widths of the tabs you select for export. Cannot modify or delete spreadsheets.</li>
+        <li><code>https://www.googleapis.com/auth/script.container.ui</code> — displays the export sidebar inside Google Sheets™ so you can choose tabs, Values-only or Formulas mode, and download the locally generated <code>.xlsx</code> file directly to your device.</li>
+      </ul>
+      <p><strong>How data is processed:</strong> When you click <strong>Download .xlsx</strong>, Google Apps Script reads only the tabs you checked and returns the payload directly to the sidebar in your browser, where the <code>.xlsx</code> workbook is assembled locally and saved to your Downloads folder. Zero copies are stored on Google Drive or any external server, and all in-memory data is discarded immediately after download.</p>
+
+      <h3>3.2 Auto Email Sheets (Google Sheets™ Add-on)</h3>
+      <p>Requests only the scopes required to generate and email selected sheet tabs on your user-configured schedule:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — identifies the open spreadsheet, active tab, and spreadsheet metadata for scheduled export.</li>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — read-only access to read cell values, formulas, formatting, and export selected tabs as clean <code>.xlsx</code>, <code>.pdf</code>, <code>.csv</code>, or inline HTML tables. Cannot modify or delete your spreadsheet data.</li>
+        <li><code>https://www.googleapis.com/auth/script.container.ui</code> — renders the Auto Email Sheets sidebar inside Google Sheets™ for creating, editing, testing, pausing, and viewing run history of schedules.</li>
+        <li><code>https://www.googleapis.com/auth/script.send_mail</code> — sends the exported report attachments and/or inline HTML tables directly from your Google account via Google's built-in <code>MailApp</code> service strictly to the recipients you explicitly configure (or to yourself on manual test runs).</li>
+        <li><code>https://www.googleapis.com/auth/script.scriptapp</code> — creates, updates, and deletes Google Apps Script time-driven triggers so your active schedules run automatically (and physically removes the trigger when you pause or delete all schedules).</li>
+        <li><code>https://www.googleapis.com/auth/script.external_request</code> — used for two narrow purposes only: (a) fetching Google's official PDF export endpoint (<code>docs.google.com/spreadsheets/d/.../export</code>) with your session OAuth token when you choose PDF format, and (b) calling our license verification endpoint (<code>https://api.alxprokudin.com</code>) when you explicitly start a 7-day Pro Trial or activate a Pro license key. Zero spreadsheet data is ever sent to <code>api.alxprokudin.com</code>.</li>
+        <li><code>https://www.googleapis.com/auth/userinfo.email</code> — reads your Google account email address to pre-fill test emails and verify optional Pro trial or subscription status.</li>
+      </ul>
+      <p><strong>How data is processed:</strong> Schedule configurations (selected tab names, schedule cadence, recipient list, format preferences) and recent run status logs (timestamp, status, file name — never cell contents) are stored solely inside Google's managed <code>PropertiesService</code> tied to your Google account and spreadsheet. When a schedule triggers, Google Apps Script generates the attachment in memory and sends it directly via <code>MailApp</code>; no copy is sent to or stored on AlxProkudin Studio servers.</p>
+
+      <h2>4. Third-Party Data Sharing Disclosure</h2>
+      <ul>
+        <li><strong>Google user data (spreadsheet contents, cell values, formulas, exported files):</strong> We do <strong>not</strong> sell, rent, transfer, or share any raw, aggregated/anonymized, or derived Google user data with any third parties, subprocessors, advertising platforms, data brokers, or AI/ML providers. In <strong>Auto Email Sheets</strong>, exported reports are delivered strictly to the email recipients you explicitly specify, using Google's native mail service.</li>
+        <li><strong>Optional Pro licensing &amp; billing (non-spreadsheet metadata only):</strong> Free features require zero external server communication. When you explicitly activate a 7-day Pro Trial or purchase a Pro subscription, only your email address, product identifier, and generated license key (never spreadsheet, webpage, or email content) are processed by:
+          <ul>
+            <li><strong>AlxProkudin License API</strong> (<code>https://api.alxprokudin.com</code>) — validates Pro keys and 7-day trial status.</li>
+            <li><strong>lava.top</strong> — independent payment processor that handles subscription billing (we never see or store payment card details).</li>
+            <li><strong>Resend</strong> — transactional email provider used solely to deliver your Pro license key email after purchase.</li>
+          </ul>
+        </li>
       </ul>
 
-      <h2>4. How Your Data Is Processed</h2>
-      <p>When you click <strong>Download .xlsx</strong>:</p>
+      <h2>5. Data Storage, Security Safeguards, Retention &amp; Deletion</h2>
       <ul>
-        <li>The Google Apps Script backend reads only the tabs you checked in the current spreadsheet via Google Sheets API v4.</li>
-        <li>The structured sheet payload is returned directly to the add-on sidebar running in your browser.</li>
-        <li>The <code>.xlsx</code> workbook is assembled locally in your browser (using the open-source ExcelJS library) and saved directly to your device's Downloads folder.</li>
-        <li>No temporary copies are created in Google Drive, and all in-memory data is discarded immediately after the download finishes or the sidebar closes.</li>
+        <li><strong>Zero retention of document content:</strong> AlxProkudin Studio does not maintain any database of user spreadsheets, webpage tables, or emails. All document processing occurs transiently in memory inside your browser or Google Apps Script runtime and is discarded immediately after export/delivery.</li>
+        <li><strong>Security safeguards:</strong>
+          <ul>
+            <li><strong>Encryption in transit:</strong> All communications with Google APIs and our optional license endpoint (<code>https://api.alxprokudin.com</code>) are protected with HTTPS / TLS 1.2+ encryption.</li>
+            <li><strong>Account-isolated configuration storage:</strong> In Auto Email Sheets, schedule settings reside inside Google's managed <code>PropertiesService</code> (isolated per user and spreadsheet under Google Cloud security controls).</li>
+            <li><strong>Restricted access &amp; protection for license records:</strong> Optional Pro license records (email address, product slug, license key, expiration date) are stored on a hardened Linux server behind HTTPS reverse proxy with encrypted disk storage, strict OS file permissions, SSH key-only authentication, and Bearer-token access controls; no human accesses user Google Workspace data.</li>
+          </ul>
+        </li>
+        <li><strong>Retention period:</strong> Spreadsheet/document content is retained for <strong>0 seconds</strong> on developer servers. Schedule settings in <code>PropertiesService</code> remain until you delete a schedule or uninstall the add-on. Optional Pro license records are retained while your license/trial is active and for billing/support continuity, or deleted immediately upon your request.</li>
+        <li><strong>Data deletion &amp; revoking access:</strong>
+          <ul>
+            <li>Uninstall any Google Sheets™ add-on or revoke its Google OAuth access anytime via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-party Connections</a>.</li>
+            <li>In Auto Email Sheets, deleting your schedules immediately removes all stored schedule settings and background triggers.</li>
+            <li>To request deletion of any optional Pro license or trial email record from <code>api.alxprokudin.com</code>, email <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> or <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a> — we process deletion requests within 72 hours.</li>
+          </ul>
+        </li>
       </ul>
 
-      <h2>5. Chrome™ Extensions (TableGrab &amp; LocalMail PDF)</h2>
+      <h2>6. Chrome™ Extensions (TableGrab &amp; LocalMail PDF)</h2>
       <ul>
         <li><strong>TableGrab:</strong> Uses <code>activeTab</code> and on-demand <code>scripting</code> only when you open the Side Panel or click Scan/Pick on a webpage. Extracted tables, grids, and exported <code>.xlsx</code>/<code>.csv</code> files are generated 100% locally in Chrome and saved to your Downloads folder. We do not collect browsing history or page content.</li>
         <li><strong>LocalMail PDF:</strong> Operates strictly on your open <code>https://mail.google.com/*</code> tab without requesting Gmail OAuth access. Email bodies, headers, receipts, and attachments are parsed and rendered into vector <code>.pdf</code> or <code>.zip</code> files 100% locally in your browser. Zero email content ever leaves your device.</li>
         <li><strong>Local Preferences:</strong> UI language, formatting presets, and cached license status are stored locally in <code>chrome.storage.local</code>.</li>
       </ul>
 
-      <h2>6. Optional Pro Licenses, Free Trials &amp; Payments</h2>
-      <ul>
-        <li>Free features work without an account or server calls.</li>
-        <li>When you explicitly start a 7-day Pro Trial or activate a Pro license key, the product sends only your product identifier, optional email address or random installation ID, and license key to our license endpoint (<code>https://api.alxprokudin.com</code>) solely to validate Pro access.</li>
-        <li>Pro subscriptions are billed by our payment processor (<strong>lava.top</strong>). We never see or store your payment card details. We store only the email address, subscription status, expiration date, and generated license key needed to deliver and support your Pro access.</li>
-        <li>You may request deletion of your license/email record at any time by emailing <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a>.</li>
-      </ul>
-
-      <h2>7. Data Storage, Retention &amp; Revoking Access</h2>
-      <p>We retain <strong>zero</strong> spreadsheet, webpage, or email content. You can uninstall any add-on or Chrome extension at any time, or revoke Google Sheets™ OAuth permissions via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-party Connections</a>.</p>
-
-      <h2>8. Changes to This Policy</h2>
+      <h2>7. Changes to This Policy</h2>
       <p>If we update this Privacy Policy, we will post the revised version on this page with an updated effective date.</p>
 
-      <h2>9. Contact</h2>
-      <p>If you have any questions about this Privacy Policy or data handling, contact us at <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> or <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
+      <h2>8. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, security practices, or data deletion requests, contact us at <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> or <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
     </article>
 
     <!-- Russian -->
     <article class="legal-card" data-lang-block="ru" style="display:none;">
       <h1>Политика конфиденциальности</h1>
-      <p class="legal-meta">Дата вступления в силу: 29 декабря 2026 г. · Все дополнения Google Таблиц и расширения Chrome от AlxProkudin Studio (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF)</p>
+      <p class="legal-meta">Дата вступления в силу: 30 декабря 2026 г. · Все дополнения Google Таблиц и расширения Chrome от AlxProkudin Studio (Single Sheet to XLSX, Auto Email Sheets, TableGrab, LocalMail PDF)</p>
 
       <div class="disclosure-box">
         <strong>Соответствие Google API Services User Data Policy (Limited Use):</strong><br>
-        Использование и передача информации, полученной AlxProkudin Studio через Google API, полностью соответствует
+        Использование и передача исходных или производных данных пользователей, полученных AlxProkudin Studio через Google Workspace API, полностью соответствует
         <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
-        включая требования Limited Use.
+        включая требования Limited Use. Мы <strong>не используем</strong> данные пользователей для обучения или улучшения моделей ИИ/ML и <strong>не подключаем</strong> сторонние ИИ-сервисы.
       </div>
 
       <h2>1. Общие положения</h2>
-      <p><strong>AlxProkudin Studio</strong> создаёт приватные утилиты для Google Workspace™ (<strong>Single Sheet to XLSX</strong>, <strong>Auto Email Sheets</strong>) и Google Chrome™ (<strong>TableGrab</strong>, <strong>LocalMail PDF</strong>). Обработка таблиц, данных веб-страниц и писем Gmail™ происходит локально в вашем браузере или внутри вашей среды Google Apps Script — мы не передаём и не храним ваши документы на своих серверах.</p>
+      <p><strong>AlxProkudin Studio</strong> создаёт приватные утилиты для Google Workspace™ (<strong>Single Sheet to XLSX</strong>, <strong>Auto Email Sheets</strong>) и Google Chrome™ (<strong>TableGrab</strong>, <strong>LocalMail PDF</strong>). Обработка таблиц, данных веб-страниц и писем Gmail™ происходит локально в вашем браузере или внутри вашей среды Google Apps Script — мы никогда не загружаем и не храним ваши документы на наших серверах.</p>
 
       <h2>2. Какие данные мы НЕ собираем</h2>
       <ul>
-        <li>Мы <strong>не собираем</strong>, не храним, не логируем, не передаём и не продаём содержимое ваших таблиц, формулы, имена файлов или данные аккаунта Google.</li>
-        <li>Мы <strong>не запрашиваем</strong> доступ к Google Диску, Gmail, Календарю или любым другим сервисам Google Workspace.</li>
-        <li>Внутри дополнения <strong>нет</strong> рекламных SDK, сторонних трекеров аналитики или профилирования.</li>
-        <li>Данные пользователей Google Workspace <strong>никогда не используются</strong> для обучения моделей ИИ/ML.</li>
+        <li>Мы <strong>не собираем</strong>, не храним, не логируем, не передаём третьим лицам и не продаём содержимое ваших таблиц, формулы, файлы или списки получателей.</li>
+        <li>Мы <strong>не запрашиваем</strong> доступ к Google Диску, входящим письмам Gmail (через API), Календарю или другим сервисам Google Workspace.</li>
+        <li>Внутри продуктов <strong>нет</strong> рекламных SDK, сторонних трекеров аналитики, профилирования и сторонних ИИ-моделей.</li>
       </ul>
 
-      <h2>3. Запрашиваемые разрешения Google (OAuth Scopes)</h2>
+      <h2>3. Разрешения Google (OAuth Scopes) и обработка данных</h2>
+      <h3>3.1 Single Sheet to XLSX</h3>
       <ul>
-        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — определение открытой таблицы и активной вкладки.</li>
-        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — доступ строго <strong>только на чтение</strong> через Google Sheets API v4 для выгрузки значений, формул, стилей, рамок ячеек, объединений и ширин столбцов выбранных вами листов. Дополнение не может изменять или удалять ваши таблицы.</li>
-        <li><code>https://www.googleapis.com/auth/script.container.ui</code> — отображение боковой панели экспорта внутри Google Таблиц.</li>
+        <li><code>spreadsheets.currentonly</code> и <code>spreadsheets.readonly</code> — доступ строго <strong>только на чтение</strong> выбранных вами листов для локальной сборки <code>.xlsx</code> в браузере.</li>
+        <li><code>script.container.ui</code> — отображение боковой панели экспорта внутри Google Таблиц.</li>
       </ul>
-
-      <h2>4. Как происходит экспорт</h2>
+      <h3>3.2 Auto Email Sheets</h3>
       <ul>
-        <li>При нажатии <strong>«Скачать .xlsx»</strong> скрипт Google Apps Script читает только отмеченные вами вкладки текущей таблицы через Google Sheets API v4.</li>
-        <li>Данные передаются напрямую в боковую панель в вашем браузере, где библиотека ExcelJS локально собирает файл <code>.xlsx</code> и сохраняет его в папку «Загрузки».</li>
-        <li>Временные копии на Google Диске не создаются; после закрытия панели данные в памяти полностью очищаются.</li>
+        <li><code>spreadsheets.currentonly</code> и <code>spreadsheets.readonly</code> — чтение выбранных листов для формирования вложений <code>.xlsx</code>, <code>.pdf</code>, <code>.csv</code> или HTML-таблицы.</li>
+        <li><code>script.container.ui</code> — отображение боковой панели настройки расписаний и журнала запусков.</li>
+        <li><code>script.send_mail</code> — отправка писем с отчётами через встроенный <code>MailApp</code> строго получателям, указанным вами.</li>
+        <li><code>script.scriptapp</code> — создание, обновление и физическое удаление фоновых триггеров расписаний.</li>
+        <li><code>script.external_request</code> — только для экспорта PDF через официальный URL Google Sheets и (опционально) проверки Pro-ключа/триала на <code>api.alxprokudin.com</code> (содержимое таблиц туда не отправляется).</li>
+        <li><code>userinfo.email</code> — подстановка вашего email в тестовую отправку и проверка опционального Pro-статуса.</li>
+      </ul>
+      <p>Настройки расписаний и краткий журнал статусов хранятся исключительно в Google <code>PropertiesService</code> вашего аккаунта и таблицы.</p>
+
+      <h2>4. Передача третьим лицам, защита данных и удаление</h2>
+      <ul>
+        <li><strong>Содержимое таблиц и документов:</strong> никогда не передаётся третьим лицам и хранится на наших серверах <strong>0 секунд</strong>.</li>
+        <li><strong>Защита данных:</strong> весь трафик шифруется по HTTPS/TLS 1.2+, настройки расписаний изолированы внутри Google <code>PropertiesService</code>, а опциональные записи Pro-лицензий (email, ключ, срок действия) защищены на выделенном сервере со строгим контролем доступа и оплатой через <code>lava.top</code> + доставкой ключа через <code>Resend</code> (данные карт нам недоступны).</li>
+        <li><strong>Удаление и отзыв доступа:</strong> вы можете удалить расширение/дополнение в любой момент, отозвать права в <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">настройках аккаунта Google</a> или запросить удаление записи о Pro-лицензии по адресу <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> (выполняем в течение 72 часов).</li>
       </ul>
 
       <h2>5. Расширения для Chrome™ (TableGrab и LocalMail PDF)</h2>
       <ul>
-        <li><strong>TableGrab:</strong> использует <code>activeTab</code> и <code>scripting</code> строго по вашему клику. Все таблицы и файлы <code>.xlsx</code>/<code>.csv</code> формируются на 100% локально в Chrome; история посещений и содержимое страниц никуда не отправляются.</li>
+        <li><strong>TableGrab:</strong> использует <code>activeTab</code> и <code>scripting</code> строго по вашему клику. Все таблицы и файлы <code>.xlsx</code>/<code>.csv</code> формируются на 100% локально в Chrome.</li>
         <li><strong>LocalMail PDF:</strong> работает локально в открытой вкладке <code>https://mail.google.com/*</code> без запроса Gmail OAuth. Письма, чеки и вложения конвертируются в <code>.pdf</code> и <code>.zip</code> строго на вашем устройстве.</li>
-        <li><strong>Проверка Pro-лицензии и триала:</strong> если вы включаете 7-дневный триал или активируете Pro-ключ, на <code>https://api.alxprokudin.com</code> отправляется только идентификатор продукта, email/ключ или случайный ID установки. Оплата обрабатывается через <strong>lava.top</strong> — данные карт нам недоступны.</li>
       </ul>
 
-      <h2>6. Хранение данных, удаление и контакты</h2>
-      <p>Мы не храним содержимое ваших таблиц, сайтов или писем. Вы можете в любой момент удалить расширение/дополнение, отозвать доступ в <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">настройках аккаунта Google</a> или запросить удаление записи о лицензии по адресу <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a>.</p>
+      <h2>6. Контакты</h2>
+      <p>По вопросам конфиденциальности и удаления данных: <a href="mailto:support@alxprokudin.com">support@alxprokudin.com</a> или <a href="mailto:alxpro.uk@gmail.com">alxpro.uk@gmail.com</a>.</p>
     </article>
   </main>
 
@@ -151,6 +188,9 @@
       <div class="footer-links">
         <a href="/" data-en="Studio home" data-ru="Главная студии">Studio home</a>
         <a href="sheet-export/">Single Sheet to XLSX</a>
+        <a href="auto-email-sheets/">Auto Email Sheets</a>
+        <a href="table-grab/">TableGrab</a>
+        <a href="local-mail-pdf/">LocalMail PDF</a>
         <a href="terms-of-service.html" data-en="Terms of Service" data-ru="Условия использования">Terms of Service</a>
       </div>
     </div>
