@@ -567,29 +567,45 @@ a:hover { text-decoration: underline; }
 .m3-carousel-dots {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
 }
 .m3-carousel-dot {
+  position: relative;
   border: none;
   padding: 0;
+  min-width: 24px;
+  height: 24px;
+  border-radius: var(--md-sys-shape-corner-full);
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: min-width 220ms var(--md-sys-motion-easing-standard);
+}
+.m3-carousel-dot::after {
+  content: "";
+  display: block;
   width: 8px;
   height: 8px;
   border-radius: var(--md-sys-shape-corner-full);
   background: var(--md-sys-color-outline-variant);
-  cursor: pointer;
   transition: width 220ms var(--md-sys-motion-easing-standard),
               background-color 200ms var(--md-sys-motion-easing-standard);
 }
-.m3-carousel-dot:hover {
+.m3-carousel-dot:hover::after {
   background: var(--md-sys-color-outline);
 }
 .m3-carousel-dot.active {
+  min-width: 30px;
+}
+.m3-carousel-dot.active::after {
   width: 24px;
   background: var(--md-sys-color-primary);
 }
 .m3-carousel-dot:focus-visible {
   outline: 2px solid var(--md-sys-color-primary);
-  outline-offset: 2px;
+  outline-offset: 0;
 }
 
 .m3-carousel-btns {
@@ -769,7 +785,7 @@ a:hover { text-decoration: underline; }
 .m3-lightbox-dots {
   display: flex;
   justify-content: center;
-  gap: 6px;
+  gap: 2px;
 }
 
 @media (max-width: 640px) {
