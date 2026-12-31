@@ -13,7 +13,9 @@
     return nav.indexOf('ru') === 0 ? 'ru' : 'en';
   }
 
-  function applyLang(lang) {
+  var INIT_DONE = false;
+
+  function applyLang(lang, isManual) {
     var l = lang === 'ru' ? 'ru' : 'en';
     document.documentElement.lang = l;
     try { localStorage.setItem(STORAGE_KEY, l); } catch (e) {}
@@ -35,14 +37,41 @@
       btns[k].classList.toggle('active', btns[k].getAttribute('data-set-lang') === l);
     }
 
+    if (isManual && INIT_DONE && window.AlxTelemetry) {
+      window.AlxTelemetry.track('lang_switch', l);
+    }
+
     try {
       window.dispatchEvent(new CustomEvent('studio-lang-change', { detail: l }));
     } catch (e) {}
   }
 
-  window.setStudioLang = applyLang;
+  window.setStudioLang = function (lang) { applyLang(lang, true); };
+
+  function bootTelemetry() {
+    var initFn = function () {
+      if (window.AlxTelemetry) {
+        window.AlxTelemetry.init({
+          project: 'alxprokudin-site',
+          host: 'web',
+          version: '1.0',
+          getTier: function () { return 'web'; },
+          getLang: function () { return document.documentElement.lang || 'en'; },
+          autoWebClicks: true
+        });
+      }
+    };
+    if (window.AlxTelemetry) { initFn(); return; }
+    var s = document.createElement('script');
+    s.src = '/telemetry.js';
+    s.async = true;
+    s.onload = initFn;
+    document.head.appendChild(s);
+  }
 
   document.addEventListener('DOMContentLoaded', function () {
-    applyLang(detectInitialLang());
+    applyLang(detectInitialLang(), false);
+    INIT_DONE = true;
+    bootTelemetry();
   });
 })();
