@@ -1,0 +1,45 @@
+# AlxProkudin Studio
+
+> Independent software studio building lightweight, privacy-first productivity utilities, add-ons, and print preflight plugins for Google Workspace, Google Chrome, Figma, and Adobe Illustrator.
+
+- Website: https://www.alxprokudin.com/
+- Support: support@alxprokudin.com
+- Languages: English (EN) and Russian (RU) in every product UI
+- Privacy architecture: 100% local in-browser or native Google Apps Script processing. Zero document uploads to developer servers, zero Drive/Gmail OAuth bloat, zero third-party ad or analytics trackers.
+- Pricing model: Generous Free tier in every tool; optional Pro plan at $5/month (with a 7-day free trial, no credit card required, 1-click cancel via lava.top).
+
+## Products
+
+### 1. Single Sheet to XLSX (Google Sheets Add-on)
+- URL: https://www.alxprokudin.com/sheet-export/
+- Price: 100% Free
+- What it solves: Export a single tab or selected tabs from Google Sheets into a clean `.xlsx` Excel workbook with a "Values-only" option that prevents broken `#REF!` cross-sheet formula errors. Preserves formatting, borders, column widths, and merged cells. Read-only permissions, zero Google Drive scope.
+
+### 2. Auto Email for Google Sheets — XLSX & PDF (Google Sheets Add-on)
+- URL: https://www.alxprokudin.com/auto-email-sheets/
+- Price: Free tier + Pro ($5/month, 7-day free trial)
+- What it solves: Automatically schedule and email specific Google Sheets tabs as clean `.xlsx` (zero `#REF!`), `.pdf`, `.csv`, or inline formatted HTML tables on daily, weekly, weekday, hourly, or month-end schedules. Supports dynamic `{{A1}}` cell tags, conditional delivery, delivery run logs, and minimal read-only scopes (zero Drive access).
+
+### 3. TableGrab — Web Table to XLSX & Sheets (Chrome Extension, Manifest V3)
+- URL: https://www.alxprokudin.com/table-grab/
+- Price: Free tier + Pro ($5/month, 7-day free trial)
+- What it solves: Detects HTML tables, CSS/React/ARIA grids, and paginated/infinite-scroll lists on any webpage and exports clean styled `.xlsx`, `.csv`, or TSV for Google Sheets 100% locally inside Chrome. Pro adds multi-page/scroll capture with auto-dedup, multi-table workbook export, empty row/column cleanup, and typed numbers/currencies/dates.
+
+### 4. LocalMail PDF — Gmail to PDF & Receipts (Chrome Extension, Manifest V3)
+- URL: https://www.alxprokudin.com/local-mail-pdf/
+- Price: Free tier + Pro ($5/month, 7-day free trial)
+- What it solves: Saves Gmail messages, receipts, and email threads locally as clean searchable vector PDFs (with Cyrillic and currency symbols) or ZIP archives — 100% inside the browser with zero Gmail OAuth and zero cloud uploads. Pro adds batch export, merged multi-thread PDF with Table of Contents, smart filename templates (`{date}`, `{sender}`, `{subject}`), and zipped attachments.
+
+### 5. PrepressCheck for Figma (Figma Plugin)
+- URL: https://www.alxprokudin.com/prepress-figma/
+- Price: Free tier + Pro ($5/month, 7-day free trial)
+- What it solves: Unlimited free print frame builder (mm/in with bleed & safe-zone guides), live print preflight (low DPI images, missing bleeds, near-black text, thin strokes, out-of-gamut RGB colors, trim hazards) with 1-click safe fixes, CMYK soft-proof preview, and 100% local vector `/DeviceCMYK` / Grayscale `PDF/X-1a` export directly from Figma.
+
+### 6. PrepressCheck for Illustrator (Adobe Illustrator CEP Plugin, CC 2022–2026)
+- URL: https://www.alxprokudin.com/prepress-illustrator/
+- Price: Free tier + Pro ($5/month, 7-day free trial)
+- What it solves: InDesign-style live preflight panel inside Adobe Illustrator (Windows & macOS) checking 5 print blocks (Links, Color/Overprint/Knockout, Image DPI, Text/Unoutlined Fonts, Bleed & Trim), 1-click Auto-Fixes, customizable JSON print profiles for print shops, and HTML/PDF preflight reports — 100% local.
+
+## Legal & Policies
+- Privacy Policy: https://www.alxprokudin.com/privacy-policy.html
+- Terms of Service: https://www.alxprokudin.com/terms-of-service.html
