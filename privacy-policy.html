@@ -59,10 +59,9 @@
       <h2>3. Google OAuth Permissions (Scopes) &amp; Data Usage</h2>
 
       <h3>3.1 Single Sheet to XLSX (Google Sheets™ Add-on)</h3>
-      <p>Requests only the minimum read-only scopes needed to export selected tabs to a local <code>.xlsx</code> file:</p>
+      <p>Requests only the minimum context-only scopes needed to export selected tabs from the active spreadsheet to a local <code>.xlsx</code> file:</p>
       <ul>
-        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — identifies the currently open spreadsheet and active tab inside Google Sheets™.</li>
-        <li><code>https://www.googleapis.com/auth/spreadsheets.readonly</code> — read-only access via Google Sheets API v4 solely to read cell values, formulas, styles, borders, merges, and column widths of the tabs you select for export. Cannot modify or delete spreadsheets.</li>
+        <li><code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> — accesses only the currently open Google Sheet where you invoke the add-on to read cell values, formulas, formatting, merges, and column widths of the tabs you select for export. Zero access to other spreadsheets or Google Drive.</li>
         <li><code>https://www.googleapis.com/auth/script.container.ui</code> — displays the export sidebar inside Google Sheets™ so you can choose tabs, Values-only or Formulas mode, and download the locally generated <code>.xlsx</code> file directly to your device.</li>
       </ul>
       <p><strong>How data is processed:</strong> When you click <strong>Download .xlsx</strong>, Google Apps Script reads only the tabs you checked and returns the payload directly to the sidebar in your browser, where the <code>.xlsx</code> workbook is assembled locally and saved to your Downloads folder. Zero copies are stored on Google Drive or any external server, and all in-memory data is discarded immediately after download.</p>
@@ -166,7 +165,7 @@
       <h2>3. Разрешения Google (OAuth Scopes) и обработка данных</h2>
       <h3>3.1 Single Sheet to XLSX</h3>
       <ul>
-        <li><code>spreadsheets.currentonly</code> и <code>spreadsheets.readonly</code> — доступ строго <strong>только на чтение</strong> выбранных вами листов для локальной сборки <code>.xlsx</code> в браузере.</li>
+        <li><code>spreadsheets.currentonly</code> — доступ строго к <strong>текущей открытой таблице</strong> для локальной сборки <code>.xlsx</code> в браузере (ноль доступа к другим файлам и Google Диску).</li>
         <li><code>script.container.ui</code> — отображение боковой панели экспорта внутри Google Таблиц.</li>
       </ul>
       <h3>3.2 Auto Email Sheets</h3>
